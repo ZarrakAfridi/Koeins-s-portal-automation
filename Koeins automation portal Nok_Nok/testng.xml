@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="Extent.Extent_listener" />
+    </listeners>
+    <test verbose="2" preserve-order="true" name="C:/Users/I-Eng/IdeaProjects/Nok_Nok">
+        <classes>
+            <!-- Class 1 -->
+<!--            <class name="org.example.">-->
+<!--&lt;!&ndash;                <methods>&ndash;&gt;-->
+<!--&lt;!&ndash;-->
+<!--&lt;!&ndash;                </methods>&ndash;&gt;-->
+<!--            </class>-->
+
+<!--            &lt;!&ndash; Class 2 &ndash;&gt;-->
+<!--            <class name="org.example.">-->
+<!--&lt;!&ndash;                <methods>&ndash;&gt;-->
+<!--&lt;!&ndash;&lt;!&ndash;                    <include name="LoginPortal"/>&ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;                </methods>&ndash;&gt;-->
+<!--            </class>-->
+
+<!--&lt;!&ndash;            &lt;!&ndash; Class 3 &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;            <class name="org.example.">&ndash;&gt;-->
+<!--&lt;!&ndash;                <methods>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                </methods>&ndash;&gt;-->
+<!--&lt;!&ndash;            </class>&ndash;&gt;-->
+
+<!--&lt;!&ndash;            <class name="org.example.Promotion">&ndash;&gt;-->
+<!--&lt;!&ndash;                <methods>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                </methods>&ndash;&gt;-->
+<!--&lt;!&ndash;            </class>&ndash;&gt;-->
+
+<!--            <class name="org.example.">-->
+<!--                <methods>-->
+<!--&lt;!&ndash;                    <include name="LoginPortal"/>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--                </methods>-->
+<!--            </class>-->
+
+<!--           <class name="org.example.CollectionMerchant">-->
+<!--                <methods>-->
+<!--                    <include name=""/>-->
+<!--                    <include name=""/>-->
+<!--                </methods>-->
+<!--            </class>-->
+
+<!--            <class name="org.example.">-->
+<!--                <methods>-->
+<!--                    <include name=""/>-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                </methods>&ndash;&gt;-->
+<!--            </class>-->
+
+<!--            <class name="org.example.Order">-->
+<!--&lt;!&ndash;                <methods>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                    <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                </methods>&ndash;&gt;-->
+<!--&lt;!&ndash;            </class>&ndash;&gt;-->
+
+<!--&lt;!&ndash;            <class name="org.example.">&ndash;&gt;-->
+<!--&lt;!&ndash;            <methods>&ndash;&gt;-->
+<!--&lt;!&ndash;                <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;                <include name=""/>&ndash;&gt;-->
+<!--&lt;!&ndash;            </methods>&ndash;&gt;-->
+<!--        </class>-->
+
+<!--            <class name="org.example.">-->
+<!--            <methods>-->
+<!--                <include name=""/>-->
+<!--                <include name=""/>-->
+<!--            </methods>-->
+<!--        </class>-->
+
+<!--            <class name="org.example.">-->
+<!--                <methods>-->
+<!--                    <include name=""/>-->
+<!--                    <include name=""/>-->
+<!--                </methods>-->
+<!--            </class>-->
+
+
+        </classes>
+    </test>
+</suite>
